@@ -1,0 +1,32 @@
+<div class="frame">
+    <div class="box">
+        <section class="leftside">
+
+            <h2>Pozostało {{this.countdown | async}} s</h2>
+            <div class="holder">
+                <div #stripe class="stripe"></div>
+            </div>
+            <h3>Matryca kodu</h3>
+            <div class="matrix">
+                @for (item of pula; track $index) {
+                    <button class="code" (click)="clickCode(item)">{{item}}</button>
+                }
+
+            </div>
+
+        </section>
+        <section class="rightside">
+
+            <h3>Sekwencje:</h3>
+
+            @for (seq of sekwencje; track $index) {
+                <div class="sequence">
+                    @for (el of seq; track $index) {
+                        <span class="step" [class.bg-green]="sekwence_wykonane[el[0]] > $index">{{this.pula[el[1]]}}</span>
+                    }
+                </div>
+            }
+
+        </section>
+    </div>
+</div>

@@ -1,0 +1,134 @@
+:host{
+    font-family: Arial;
+    // height: 100%;
+    display: flex;
+
+    --bord: 1px solid rgb(17, 48, 46);
+    --col: rgba(189, 189, 189, 0.945);
+
+    .frame{
+        display: flex;
+        position: absolute;
+        top: 0px;
+        bottom: 0px;
+        left: 0px;
+        right: 0px;
+        background-color: rgb(3, 6, 7);
+        justify-content: center;
+        align-items: center;
+        overflow: auto;
+    
+        .box{
+            // width: 80%;
+            margin: 0 1rem;
+            // height: 80%;
+            background-color: rgb(7, 14, 13);
+            // background-image: linear-gradient(90deg, rgb(25, 68, 66), rgb(60, 82, 81));
+            border: var(--bord);
+            border-radius: 10px;
+            display: flex;
+            flex-direction: row;
+
+            .leftside{
+                margin: 1rem;
+                padding: 0.5rem;
+                border: var(--bord);
+                border-radius: 10px;
+                flex-grow: 1;
+                flex-basis: 60%;
+                display: flex;
+                flex-direction: column;
+                align-items: center;
+                justify-content: center;
+
+                .holder{
+                    height: 25px;
+                    width: 70%;
+                    border: 1px solid rgb(32, 48, 43);
+                    margin-bottom: 1rem;
+
+                    .stripe{
+                        height: 100%;
+                        width: 30%;
+                        background-color: rgb(17, 45, 43);
+                    }
+                }
+
+                h3{
+                    background-image: linear-gradient(90deg, rgb(23, 33, 32), rgb(9, 27, 26));
+                    color: var(--col);
+                    padding: 0.5rem 1px;
+                    width: 70%;
+                    margin: 0;
+                    text-align: center;
+                }
+
+                h2{
+                    color: var(--col);
+                    width: 70%;
+                    margin-bottom: 1rem;
+                    text-align: center;
+                }
+
+                .matrix{
+                    // height: 60%;
+                    // width: 70%;
+                    margin: 0 1rem;
+                    border: var(--bord);
+                    border-radius: 0 0 10px 10px;
+                    display: grid;
+                    grid-template-columns: 1fr 1fr 1fr 1fr 1fr;
+
+                    .code{
+                        display: flex;
+                        align-items: center;
+                        justify-content: center;
+                        border: var(--bord);
+                        font-size: 2rem;
+                        background-color: transparent;
+                        color: var(--col);
+                        cursor: pointer;
+                        margin: 1rem;
+
+                        &:hover{
+                            background-color: rgb(18, 50, 48);
+                            color: var(--col);
+                        }
+                    }
+                }
+            }
+            
+            .rightside{
+                margin: 2rem;
+                margin: 2rem;
+                border: var(--bord);
+                border-radius: 10px;
+                flex-grow: 1;
+
+                h3{
+                    font-size: 2rem;
+                    color: var(--col);
+                    text-align: center;
+                }
+
+                .sequence{
+                    margin: 1rem;
+                    border: var(--bord);
+                    padding: 1rem;
+
+                    .step{
+                        padding: 1rem;
+                        font-size: 1.5rem;
+                        color: var(--col);
+                    }
+
+                    .bg-green{
+                        background-color: green;
+                    }
+                }
+            }
+
+        }
+    }
+}
+

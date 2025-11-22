@@ -1,0 +1,39 @@
+<button (click)="backToPlot()">Wroc</button>
+
+<div class="frame">
+    <div class="box">
+        <section class="leftside">
+
+            <h2 #timer></h2>
+            <div class="holder">
+                <div #stripe class="stripe"></div>
+            </div>
+            <h3>Matryca kodu</h3>
+            <div class="matrix">
+                @for (item of pula; track $index) {
+                    <button class="code" (click)="clickCode(item)">{{item}}</button>
+                }
+
+            </div>
+
+        </section>
+        <section class="rightside" style="margin: 15px; margin-left: 0px;">
+
+            <h3>Sekwencje:</h3>
+
+            @for (seq of sekwencje; track $index) {
+                <div class="sequence">
+                    @for (el of seq; track $index) {
+                        <span class="step" [class.bg-green]="sekwence_wykonane[el[0]] > $index">{{this.pula[el[1]]}}</span>
+                    }
+                </div>
+            }
+
+            <p style="color: white; margin: 15px;">*Ułóż powyższą sekwęncję z elementów z lewego okna</p>
+
+        </section>
+        
+    </div>
+
+    
+</div>
